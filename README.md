@@ -59,6 +59,8 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 Deployed using [Vercel](https://vercel.com/).
 
+Deployed link: https://pixels-and-chaos.vercel.app/
+
 ## Inspiration
 
 Inspired by a creative website discovered through its deployed work. This project is my own frontend implementation for learning and portfolio purposes.
