@@ -62,6 +62,7 @@ Deployed using [Vercel](https://vercel.com/).
 ## Inspiration
 
 Inspired by a creative website discovered through its deployed work. This project is my own frontend implementation for learning and portfolio purposes.
+
 Cc: Anish Pujari
 
 ## Author
